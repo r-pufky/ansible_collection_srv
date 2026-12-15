@@ -1,6 +1,61 @@
 ---
 ancestor: 0.6.6
 releases:
+  1.2.1:
+    release_date: '2026-12-15'
+    codename: '2026-12-15'
+    changes:
+      release_summary: 'Update role validations.'
+      major_changes:
+        - 'N/A'
+      minor_changes:
+        - 'roles/foregjo - 4.0.8 - Validate v15.0.13.'
+        - 'roles/nginx - 3.0.4 - Validate v1.31.11.'
+        - 'roles/pihole - 7.0.1 - Validate v6.6.'
+        - 'roles/traefik - 3.0.5 - Validate v3.8.2.'
+      breaking_changes:
+        - 'N/A'
+      deprecated_features:
+        - 'N/A'
+      removed_features:
+        - 'N/A'
+      security_fixes:
+        - 'N/A'
+      bugfixes:
+        - 'N/A'
+    objects:
+      role:
+        - name: 'forgejo'
+          description: 'Forgejo installation from public release tarball.'
+          namespace: null
+        - name: 'gcp_ddns'
+          description: 'GCP Dynamic DNS updater.'
+          namespace: null
+        - name: 'imapsync'
+          description: 'IMAP transfer tool.'
+          namespace: null
+        - name: 'maria'
+          description: 'Manage Maria databases.'
+          namespace: null
+        - name: 'mox'
+          description: 'Manage Mox (Mail) server.'
+          namespace: null
+        - name: 'nginx'
+          description: 'NGINX installation from public release tarball.'
+          namespace: null
+        - name: 'pihole'
+          description:
+            'PiHole installation from public release.'
+          namespace: null
+        - name: 'postgres'
+          description: 'Manage Postgres databases.'
+          namespace: null
+        - name: 'traefik'
+          description: 'Application Proxy Server.'
+          namespace: null
+        - name: 'vsftpd'
+          description: 'VSFTPd service configuration.'
+          namespace: null
   1.2.0:
     release_date: '2026-10-23'
     codename: '2026-10-23'
